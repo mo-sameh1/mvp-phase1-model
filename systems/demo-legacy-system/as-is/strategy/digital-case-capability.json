@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Capability",
+  "confidence": "observed",
+  "documentation": "The organization needs a digital case management capability for permit handling.",
+  "evidence": [
+    {
+      "excerpt": "build a digital case management capability for permit handling",
+      "locator": "/evidence/strategy/strategy-brief.md:3",
+      "source_type": "strategy"
+    }
+  ],
+  "id": "digital-case-capability",
+  "layer": "strategy",
+  "name": "Digital Case Management Capability",
+  "relationships": []
+}

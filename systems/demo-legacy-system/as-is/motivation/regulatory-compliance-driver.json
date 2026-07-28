@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Driver",
+  "confidence": "observed",
+  "documentation": "A regulatory compliance mandate drives auditable digital access for permit services.",
+  "evidence": [
+    {
+      "excerpt": "regulatory compliance mandate requiring permit services to provide auditable digital access",
+      "locator": "/evidence/motivation/digital-access-policy.md:3-4",
+      "source_type": "policy"
+    }
+  ],
+  "id": "regulatory-compliance-driver",
+  "layer": "motivation",
+  "name": "Regulatory Compliance Mandate",
+  "relationships": []
+}

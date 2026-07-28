@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Artifact",
+  "confidence": "observed",
+  "documentation": "The SQL schema file is a deployable artifact defining the case_record table.",
+  "evidence": [
+    {
+      "excerpt": "CREATE TABLE case_record",
+      "locator": "/evidence/code/schema/case.sql:1-6",
+      "source_type": "db_schema"
+    }
+  ],
+  "id": "case-database-artifact",
+  "layer": "technology",
+  "name": "Case Database Artifact",
+  "relationships": []
+}

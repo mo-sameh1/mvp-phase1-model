@@ -1,0 +1,16 @@
+{
+  "archimate_type": "System Software",
+  "confidence": "observed",
+  "documentation": "The docker image entry indicates a Python container runtime used to run the case application.",
+  "evidence": [
+    {
+      "excerpt": "resource \"docker_image\" \"case_runtime\"",
+      "locator": "/evidence/infra/main.tf:8-10",
+      "source_type": "iac"
+    }
+  ],
+  "id": "container-runtime",
+  "layer": "technology",
+  "name": "Container Runtime",
+  "relationships": []
+}

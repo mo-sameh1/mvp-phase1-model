@@ -1,0 +1,28 @@
+{
+  "archimate_type": "Application Service",
+  "confidence": "observed",
+  "documentation": "The CaseHandlingService is an externally visible service for submitting and tracking cases.",
+  "evidence": [
+    {
+      "excerpt": "Externally visible service for submitting and tracking cases.",
+      "locator": "/evidence/code/src/case_service.py:13-17",
+      "source_type": "source_code"
+    }
+  ],
+  "id": "case-handling-service",
+  "layer": "application",
+  "name": "Case Handling Service",
+  "relationships": [
+    {
+      "evidence": [
+        {
+          "excerpt": "The Case API exposes the Case Handling Service to the Permit Review Process.",
+          "locator": "/evidence/integration/api-integrations.md:3",
+          "source_type": "integration_notes"
+        }
+      ],
+      "target_id": "permit-review-process",
+      "type": "Serving"
+    }
+  ]
+}

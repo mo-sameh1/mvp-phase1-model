@@ -1,0 +1,19 @@
+{
+  "counts_by_layer": {
+    "application": 7,
+    "business": 2,
+    "motivation": 2,
+    "strategy": 2,
+    "technology": 3
+  },
+  "report_paths": [
+    "/home/mo-sameh1/Documents/GitHub/mvp-phase1-model/systems/demo-legacy-system/reports/epic-g-smoke/validation-report.json",
+    "/home/mo-sameh1/Documents/GitHub/mvp-phase1-model/systems/demo-legacy-system/reports/epic-g-smoke/validation-report.md"
+  ],
+  "run_id": "epic-g-smoke",
+  "status": "passed",
+  "system_id": "demo-legacy-system",
+  "total_elements": 16,
+  "total_relationships": 4,
+  "violations": []
+}

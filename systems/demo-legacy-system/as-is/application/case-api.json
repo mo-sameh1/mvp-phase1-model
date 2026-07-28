@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Application Interface",
+  "confidence": "observed",
+  "documentation": "The OpenAPI definition exposes a POST endpoint for submitting permit cases.",
+  "evidence": [
+    {
+      "excerpt": "POST /cases submits a permit case",
+      "locator": "/evidence/code/openapi.yaml:1-8",
+      "source_type": "api_spec"
+    }
+  ],
+  "id": "case-api",
+  "layer": "application",
+  "name": "Case API",
+  "relationships": []
+}

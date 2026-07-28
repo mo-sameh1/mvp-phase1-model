@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Course of Action",
+  "confidence": "observed",
+  "documentation": "Permit intake and review should move into an online service channel while preserving traceable review decisions.",
+  "evidence": [
+    {
+      "excerpt": "move permit intake and review into an online service channel",
+      "locator": "/evidence/strategy/strategy-brief.md:5-6",
+      "source_type": "strategy"
+    }
+  ],
+  "id": "online-service-course-of-action",
+  "layer": "strategy",
+  "name": "Online Service Channel",
+  "relationships": []
+}
