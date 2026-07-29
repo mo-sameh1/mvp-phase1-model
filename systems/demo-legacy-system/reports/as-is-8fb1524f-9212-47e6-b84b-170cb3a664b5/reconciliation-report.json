@@ -1,0 +1,15 @@
+{
+  "ambiguous_conflicts": [],
+  "counts_after_by_layer": {},
+  "counts_before_by_layer": {},
+  "merge_decisions": [],
+  "report_paths": [
+    "/home/mo-sameh1/Documents/GitHub/mvp-phase1-model/systems/demo-legacy-system/reports/as-is-8fb1524f-9212-47e6-b84b-170cb3a664b5/reconciliation-report.json",
+    "/home/mo-sameh1/Documents/GitHub/mvp-phase1-model/systems/demo-legacy-system/reports/as-is-8fb1524f-9212-47e6-b84b-170cb3a664b5/reconciliation-report.md"
+  ],
+  "run_id": "as-is-8fb1524f-9212-47e6-b84b-170cb3a664b5",
+  "status": "completed",
+  "system_id": "demo-legacy-system",
+  "total_elements_after": 0,
+  "total_elements_before": 0
+}
