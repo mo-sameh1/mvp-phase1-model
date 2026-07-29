@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Course of Action",
+  "confidence": "observed",
+  "documentation": "Move permit intake and review into an online service channel, while preserving traceable review decisions.",
+  "evidence": [
+    {
+      "excerpt": "The preferred course of action is to move permit intake and review into an online service channel, while preserving traceable review decisions.",
+      "locator": "/evidence/strategy/strategy-brief.md:5-6",
+      "source_type": "document"
+    }
+  ],
+  "id": "online-service-channel-transition",
+  "layer": "strategy",
+  "name": "Online Service Channel Transition",
+  "relationships": []
+}

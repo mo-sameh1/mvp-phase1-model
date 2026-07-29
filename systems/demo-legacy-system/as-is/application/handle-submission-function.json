@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Application Function",
+  "confidence": "observed",
+  "documentation": "Function to handle the submission of a case record.",
+  "evidence": [
+    {
+      "excerpt": "def handle_submission(self, case_record: dict) -> str:",
+      "locator": "/evidence/code/src/case_service.py:16",
+      "source_type": "code"
+    }
+  ],
+  "id": "handle-submission-function",
+  "layer": "application",
+  "name": "Handle Submission Function",
+  "relationships": []
+}

@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Artifact",
+  "confidence": "observed",
+  "documentation": "Docker image using python:3.11-slim for the case runtime.",
+  "evidence": [
+    {
+      "excerpt": "resource \"docker_image\" \"case_runtime\" { name = \"python:3.11-slim\" }",
+      "locator": "/evidence/infra/main.tf:9-11",
+      "source_type": "iac"
+    }
+  ],
+  "id": "case-runtime-artifact",
+  "layer": "technology",
+  "name": "Case Runtime Artifact",
+  "relationships": []
+}

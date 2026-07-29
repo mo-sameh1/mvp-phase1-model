@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Business Actor",
+  "confidence": "observed",
+  "documentation": "The citizen applicant who starts the permit request.",
+  "evidence": [
+    {
+      "excerpt": "The citizen applicant starts the request and provides the required documents.",
+      "locator": "/evidence/business/interview-transcript.md:4",
+      "source_type": "transcript"
+    }
+  ],
+  "id": "citizen-applicant",
+  "layer": "business",
+  "name": "Citizen Applicant",
+  "relationships": []
+}

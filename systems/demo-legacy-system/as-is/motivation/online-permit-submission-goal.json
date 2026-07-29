@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Goal",
+  "confidence": "observed",
+  "documentation": "Citizens should be able to submit permit requests through an online channel without visiting a branch office.",
+  "evidence": [
+    {
+      "excerpt": "Goal: citizens should be able to submit permit requests through an online channel without visiting a branch office.",
+      "locator": "/evidence/motivation/digital-access-policy.md:6-7",
+      "source_type": "document"
+    }
+  ],
+  "id": "online-permit-submission-goal",
+  "layer": "motivation",
+  "name": "Online Permit Submission Goal",
+  "relationships": []
+}

@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Node",
+  "confidence": "observed",
+  "documentation": "AWS EC2 instance serving as the application server node.",
+  "evidence": [
+    {
+      "excerpt": "resource \"aws_instance\" \"app_server\" { ... tags = { Name = \"app-server-node\" } }",
+      "locator": "/evidence/infra/main.tf:1-7",
+      "source_type": "iac"
+    }
+  ],
+  "id": "app-server-node",
+  "layer": "technology",
+  "name": "App Server Node",
+  "relationships": []
+}

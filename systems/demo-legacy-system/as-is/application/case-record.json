@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Data Object",
+  "confidence": "observed",
+  "documentation": "A record containing citizen identity, status, and payload for a permit case.",
+  "evidence": [
+    {
+      "excerpt": "        case_record = {\\n            \"citizen_id\": citizen_id,\\n            \"status\": \"submitted\",\\n            \"payload\": payload,\\n        }",
+      "locator": "/evidence/code/src/case_service.py:5-9",
+      "source_type": "code"
+    }
+  ],
+  "id": "case-record",
+  "layer": "application",
+  "name": "Case Record",
+  "relationships": []
+}

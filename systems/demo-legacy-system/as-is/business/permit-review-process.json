@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Business Process",
+  "confidence": "observed",
+  "documentation": "Process that checks the application, validates the documents, and approves or rejects the permit.",
+  "evidence": [
+    {
+      "excerpt": "The permit review process checks the application, validates the documents, and approves or rejects the permit.",
+      "locator": "/evidence/business/interview-transcript.md:7-8",
+      "source_type": "transcript"
+    }
+  ],
+  "id": "permit-review-process",
+  "layer": "business",
+  "name": "Permit Review Process",
+  "relationships": []
+}

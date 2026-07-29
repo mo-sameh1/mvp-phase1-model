@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Driver",
+  "confidence": "observed",
+  "documentation": "Regulatory compliance mandate requiring permit services to provide auditable digital access for citizens.",
+  "evidence": [
+    {
+      "excerpt": "The modernization program is driven by a regulatory compliance mandate requiring permit services to provide auditable digital access for citizens.",
+      "locator": "/evidence/motivation/digital-access-policy.md:3-4",
+      "source_type": "document"
+    }
+  ],
+  "id": "regulatory-compliance-mandate",
+  "layer": "motivation",
+  "name": "Regulatory Compliance Mandate",
+  "relationships": []
+}
