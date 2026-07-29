@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Application Interface",
+  "confidence": "observed",
+  "documentation": "API for managing permit cases.",
+  "evidence": [
+    {
+      "excerpt": "title: Permit Case API",
+      "locator": "/evidence/code/openapi.yaml:3",
+      "source_type": "code"
+    }
+  ],
+  "id": "permit-case-api",
+  "layer": "application",
+  "name": "Permit Case API",
+  "relationships": []
+}

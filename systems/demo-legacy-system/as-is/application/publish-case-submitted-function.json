@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Application Function",
+  "confidence": "observed",
+  "documentation": "Publishes a case-submitted audit event.",
+  "evidence": [
+    {
+      "excerpt": "def publish_case_submitted(self, permit_case: PermitCase) -> dict[str, str]:",
+      "locator": "/evidence/code/src/case_service.py:27",
+      "source_type": "code"
+    }
+  ],
+  "id": "publish-case-submitted-function",
+  "layer": "application",
+  "name": "Publish Case Submitted Function",
+  "relationships": []
+}

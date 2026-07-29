@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Application Component",
+  "confidence": "observed",
+  "documentation": "Application component that exposes the case handling service.",
+  "evidence": [
+    {
+      "excerpt": "class CaseManagementSystem:\n    \"\"\"Application component that exposes the case handling service.\"\"\"",
+      "locator": "/evidence/code/src/case_service.py:13-14",
+      "source_type": "code"
+    }
+  ],
+  "id": "case-management-system",
+  "layer": "application",
+  "name": "Case Management System",
+  "relationships": []
+}

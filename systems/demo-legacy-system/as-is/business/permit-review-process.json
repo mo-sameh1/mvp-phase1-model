@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Business Process",
+  "confidence": "observed",
+  "documentation": "The process used for reviewing permit applications, also referred to as PermitReviewProcess.",
+  "evidence": [
+    {
+      "excerpt": "We call it the Permit Review Process in business procedure documents. Older integration notes write the same process name without spaces as PermitReviewProcess, but both names refer to the same business process.",
+      "locator": "/evidence/business/interview-transcript.md:13-15",
+      "source_type": "SME interview transcript"
+    }
+  ],
+  "id": "permit-review-process",
+  "layer": "business",
+  "name": "Permit Review Process",
+  "relationships": []
+}

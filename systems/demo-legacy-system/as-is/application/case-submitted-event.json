@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Application Event",
+  "confidence": "observed",
+  "documentation": "Event triggered when a case is submitted.",
+  "evidence": [
+    {
+      "excerpt": "\"event_type\": \"case_submitted\",",
+      "locator": "/evidence/code/src/case_service.py:29",
+      "source_type": "code"
+    }
+  ],
+  "id": "case-submitted-event",
+  "layer": "application",
+  "name": "Case Submitted Event",
+  "relationships": []
+}

@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Application Function",
+  "confidence": "observed",
+  "documentation": "Submits a permit case.",
+  "evidence": [
+    {
+      "excerpt": "def submit_case(self, applicant_id: str) -> PermitCase:",
+      "locator": "/evidence/code/src/case_service.py:16",
+      "source_type": "code"
+    }
+  ],
+  "id": "submit-case-function",
+  "layer": "application",
+  "name": "Submit Case Function",
+  "relationships": []
+}

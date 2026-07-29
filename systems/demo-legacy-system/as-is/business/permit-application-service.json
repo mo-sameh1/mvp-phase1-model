@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Business Service",
+  "confidence": "observed",
+  "documentation": "The service provided by the office to citizens for permit applications.",
+  "evidence": [
+    {
+      "excerpt": "The office provides a Permit Application Service to citizens.",
+      "locator": "/evidence/business/interview-transcript.md:19",
+      "source_type": "SME interview transcript"
+    }
+  ],
+  "id": "permit-application-service",
+  "layer": "business",
+  "name": "Permit Application Service",
+  "relationships": []
+}
