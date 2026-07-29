@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Application Interface",
+  "confidence": "observed",
+  "documentation": "API interface for the Permit Case system.",
+  "evidence": [
+    {
+      "excerpt": "openapi: 3.0.3\ninfo:\n  title: Permit Case API\n  version: \"1.0\"",
+      "locator": "/evidence/code/openapi.yaml:1-4",
+      "source_type": "code"
+    }
+  ],
+  "id": "permit-case-api",
+  "layer": "application",
+  "name": "Permit Case API",
+  "relationships": []
+}
