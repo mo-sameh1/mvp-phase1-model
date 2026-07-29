@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Node",
+  "confidence": "observed",
+  "documentation": "Postgres database instance for the permit system.",
+  "evidence": [
+    {
+      "excerpt": "resource \"aws_db_instance\" \"permit_database\" { identifier = \"permit-database\" engine = \"postgres\" }",
+      "locator": "/evidence/infra/main.tf:15-19",
+      "source_type": "iac"
+    }
+  ],
+  "id": "permit-database",
+  "layer": "technology",
+  "name": "permit-database",
+  "relationships": []
+}

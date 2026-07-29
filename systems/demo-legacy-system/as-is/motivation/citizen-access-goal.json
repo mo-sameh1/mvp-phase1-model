@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Goal",
+  "confidence": "observed",
+  "documentation": "Applicants should be able to submit a permit request online and later see the case status without calling the service desk.",
+  "evidence": [
+    {
+      "excerpt": "The office also has a citizen access goal: applicants should be able to submit a permit request online and later see the case status without calling the service desk.",
+      "locator": "/evidence/motivation/digital-access-policy.md:7-9",
+      "source_type": "internal policy summary"
+    }
+  ],
+  "id": "citizen-access-goal",
+  "layer": "motivation",
+  "name": "Citizen Access Goal",
+  "relationships": []
+}

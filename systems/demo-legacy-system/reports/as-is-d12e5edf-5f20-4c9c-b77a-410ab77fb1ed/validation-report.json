@@ -1,0 +1,19 @@
+{
+  "counts_by_layer": {
+    "application": 5,
+    "business": 4,
+    "motivation": 2,
+    "strategy": 2,
+    "technology": 3
+  },
+  "report_paths": [
+    "/home/mo-sameh1/Documents/GitHub/mvp-phase1-model/systems/demo-legacy-system/reports/as-is-d12e5edf-5f20-4c9c-b77a-410ab77fb1ed/validation-report.json",
+    "/home/mo-sameh1/Documents/GitHub/mvp-phase1-model/systems/demo-legacy-system/reports/as-is-d12e5edf-5f20-4c9c-b77a-410ab77fb1ed/validation-report.md"
+  ],
+  "run_id": "as-is-d12e5edf-5f20-4c9c-b77a-410ab77fb1ed",
+  "status": "passed",
+  "system_id": "demo-legacy-system",
+  "total_elements": 16,
+  "total_relationships": 2,
+  "violations": []
+}

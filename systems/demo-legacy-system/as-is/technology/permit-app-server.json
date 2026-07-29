@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Node",
+  "confidence": "observed",
+  "documentation": "AWS EC2 instance serving as the application server for the permit system.",
+  "evidence": [
+    {
+      "excerpt": "resource \"aws_instance\" \"permit_app_server\" { ... tags = { Name = \"permit-app-server\" } }",
+      "locator": "/evidence/infra/main.tf:5-13",
+      "source_type": "iac"
+    }
+  ],
+  "id": "permit-app-server",
+  "layer": "technology",
+  "name": "permit-app-server",
+  "relationships": []
+}
