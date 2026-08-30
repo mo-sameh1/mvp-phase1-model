@@ -1,7 +1,7 @@
 {
   "archimate_type": "Artifact",
   "confidence": "observed",
-  "documentation": "Docker image used as the runtime for the permit system.",
+  "documentation": "Docker image used for the permit runtime environment.",
   "evidence": [
     {
       "excerpt": "resource \"docker_image\" \"permit_runtime\" { name = \"example/permit-runtime:1.0\" }",
@@ -11,6 +11,6 @@
   ],
   "id": "permit-runtime-image",
   "layer": "technology",
-  "name": "example/permit-runtime:1.0",
+  "name": "Permit Runtime Image",
   "relationships": []
 }

@@ -4,7 +4,7 @@
   "documentation": "Publishes a case-submitted audit event for downstream reporting.",
   "evidence": [
     {
-      "excerpt": "class AuditPublisher:\n    \"\"\"Publishes a case-submitted audit event for downstream reporting.\"\"\"",
+      "excerpt": "class AuditPublisher:\\n    \\\"\\\"\\\"Publishes a case-submitted audit event for downstream reporting.\\\"\\\"\\\"",
       "locator": "/evidence/code/src/case_service.py:34-35",
       "source_type": "code"
     }

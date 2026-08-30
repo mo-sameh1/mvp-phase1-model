@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Requirement",
+  "confidence": "observed",
+  "documentation": "The MVP must preserve evidence links from any generated model element back to the source material used to identify it.",
+  "evidence": [
+    {
+      "excerpt": "the MVP must preserve evidence links from any generated model element back to the source material used to identify it.",
+      "locator": "/evidence/motivation/digital-access-policy.md:11-12",
+      "source_type": "internal policy summary"
+    }
+  ],
+  "id": "evidence-preservation-requirement",
+  "layer": "motivation",
+  "name": "Evidence Preservation Requirement",
+  "relationships": []
+}

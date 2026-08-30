@@ -1,10 +1,10 @@
 {
   "archimate_type": "Data Object",
   "confidence": "observed",
-  "documentation": "Data structure representing a permit case.",
+  "documentation": "Represents a permit case with ID, applicant ID, and status.",
   "evidence": [
     {
-      "excerpt": "@dataclass(frozen=True)\nclass PermitCase:\n    case_id: str\n    applicant_id: str\n    status: str",
+      "excerpt": "@dataclass(frozen=True)\\nclass PermitCase:\\n    case_id: str\\n    applicant_id: str\\n    status: str",
       "locator": "/evidence/code/src/case_service.py:6-10",
       "source_type": "code"
     }

@@ -4,7 +4,7 @@
   "documentation": "Application service that accepts permit cases and returns status to callers.",
   "evidence": [
     {
-      "excerpt": "class CaseHandlingService:\n    \"\"\"Application service that accepts permit cases and returns status to callers.\"\"\"",
+      "excerpt": "class CaseHandlingService:\\n    \\\"\\\"\\\"Application service that accepts permit cases and returns status to callers.\\\"\\\"\\\"",
       "locator": "/evidence/code/src/case_service.py:24-25",
       "source_type": "code"
     }
@@ -18,7 +18,7 @@
         {
           "excerpt": "Case Handling Service serves Permit Review Process.",
           "locator": "/evidence/integration/api-integrations.md:9",
-          "source_type": "integration mapping notes"
+          "source_type": "integration"
         }
       ],
       "target_id": "permit-review-process",

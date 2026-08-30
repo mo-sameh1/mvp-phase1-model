@@ -1,12 +1,12 @@
 {
   "archimate_type": "Business Role",
   "confidence": "observed",
-  "documentation": "Officer responsible for reviewing submitted permit documents and approving cases.",
+  "documentation": "A role responsible for reviewing submitted documents and either requesting changes or approving the case.",
   "evidence": [
     {
       "excerpt": "A Permit Officer reviews the submitted documents and either requests changes or approves the case.",
       "locator": "/evidence/business/interview-transcript.md:8-9",
-      "source_type": "SME interview transcript"
+      "source_type": "interview-transcript"
     }
   ],
   "id": "permit-officer",
