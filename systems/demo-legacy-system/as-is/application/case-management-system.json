@@ -1,0 +1,28 @@
+{
+  "archimate_type": "Application Component",
+  "confidence": "observed",
+  "documentation": "Application component that exposes the case handling service. Manages permit case submission and status tracking.",
+  "evidence": [
+    {
+      "excerpt": "class CaseManagementSystem:\n    \"\"\"Application component that exposes the case handling service.\"\"\"\n\n    def submit_case(self, applicant_id: str) -> PermitCase:",
+      "locator": "code/src/case_service.py:13-21",
+      "source_type": "code"
+    }
+  ],
+  "id": "case-management-system",
+  "layer": "application",
+  "name": "Case Management System",
+  "relationships": [
+    {
+      "evidence": [
+        {
+          "excerpt": "Case Management System realizes Case Handling Service.",
+          "locator": "integration/api-integrations.md:8",
+          "source_type": "integration"
+        }
+      ],
+      "target_id": "case-handling-service",
+      "type": "Realization"
+    }
+  ]
+}

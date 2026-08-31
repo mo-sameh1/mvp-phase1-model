@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Node",
+  "confidence": "observed",
+  "documentation": "PostgreSQL database instance (permit-database) storing permit application data in permitdb database.",
+  "evidence": [
+    {
+      "excerpt": "resource \"aws_db_instance\" \"permit_database\" {\n  identifier = \"permit-database\"\n  engine     = \"postgres\"\n  db_name    = \"permitdb\"\n}",
+      "locator": "/evidence/infra/main.tf:15-19",
+      "source_type": "code"
+    }
+  ],
+  "id": "permit-database",
+  "layer": "technology",
+  "name": "Permit Database",
+  "relationships": []
+}
