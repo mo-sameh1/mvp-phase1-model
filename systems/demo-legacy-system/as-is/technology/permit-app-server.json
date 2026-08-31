@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Node",
+  "confidence": "observed",
+  "documentation": "AWS EC2 instance (t3.small) hosting the permit application. Tagged as part of demo-legacy-system.",
+  "evidence": [
+    {
+      "excerpt": "resource \"aws_instance\" \"permit_app_server\" {\n  ami           = \"ami-00000000000000000\"\n  instance_type = \"t3.small\"\n\n  tags = {\n    Name   = \"permit-app-server\"\n    System = \"demo-legacy-system\"\n  }\n}",
+      "locator": "/evidence/infra/main.tf:5-13",
+      "source_type": "code"
+    }
+  ],
+  "id": "permit-app-server",
+  "layer": "technology",
+  "name": "Permit App Server",
+  "relationships": []
+}

@@ -1,0 +1,28 @@
+{
+  "archimate_type": "Goal",
+  "confidence": "observed",
+  "documentation": "Strategic goal to enable citizens to independently submit permit requests and track case status through digital channels.",
+  "evidence": [
+    {
+      "excerpt": "Citizen self-service goal",
+      "locator": "/evidence/strategy/strategy-brief.md:13",
+      "source_type": "strategy"
+    }
+  ],
+  "id": "citizen-self-service-goal",
+  "layer": "motivation",
+  "name": "Citizen Self-Service Goal",
+  "relationships": [
+    {
+      "evidence": [
+        {
+          "excerpt": "The office also has a citizen access goal: applicants should be able to submit a permit request online and later see the case status without calling the service desk.",
+          "locator": "motivation/digital-access-policy.md:8-9",
+          "source_type": "policy"
+        }
+      ],
+      "target_id": "citizen-access-goal",
+      "type": "Specialization"
+    }
+  ]
+}

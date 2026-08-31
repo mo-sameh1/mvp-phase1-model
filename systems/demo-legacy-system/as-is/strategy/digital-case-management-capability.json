@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Capability",
+  "confidence": "observed",
+  "documentation": "Strategic capability to manage permit cases digitally around the existing permit workflow, enabling online submission and status tracking.",
+  "evidence": [
+    {
+      "excerpt": "The team plans to build a digital case management capability around the existing permit workflow.",
+      "locator": "/evidence/strategy/strategy-brief.md:6",
+      "source_type": "strategy"
+    }
+  ],
+  "id": "digital-case-management-capability",
+  "layer": "strategy",
+  "name": "Digital Case Management Capability",
+  "relationships": []
+}
