@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Data Object",
+  "confidence": "observed",
+  "documentation": "Data object representing a permit case with case ID, applicant ID, and status. Encapsulates the core domain entity for case management.",
+  "evidence": [
+    {
+      "excerpt": "@dataclass(frozen=True)\nclass PermitCase:\n    case_id: str\n    applicant_id: str\n    status: str",
+      "locator": "code/src/case_service.py:6-10",
+      "source_type": "code"
+    }
+  ],
+  "id": "permit-case-data-object",
+  "layer": "application",
+  "name": "Permit Case",
+  "relationships": []
+}

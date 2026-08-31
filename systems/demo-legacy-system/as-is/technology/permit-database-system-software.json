@@ -1,0 +1,16 @@
+{
+  "archimate_type": "System Software",
+  "confidence": "observed",
+  "documentation": "PostgreSQL database instance (permit-database) providing data persistence for the permit application. Engine: postgres, Database: permitdb.",
+  "evidence": [
+    {
+      "excerpt": "resource \"aws_db_instance\" \"permit_database\" {\n  identifier = \"permit-database\"\n  engine     = \"postgres\"\n  db_name    = \"permitdb\"\n}",
+      "locator": "/evidence/infra/main.tf:15-19",
+      "source_type": "iac"
+    }
+  ],
+  "id": "permit-database-system-software",
+  "layer": "technology",
+  "name": "Permit Database",
+  "relationships": []
+}

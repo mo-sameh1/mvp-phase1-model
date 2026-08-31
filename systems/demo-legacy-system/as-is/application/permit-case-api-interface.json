@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Application Interface",
+  "confidence": "observed",
+  "documentation": "REST API interface for permit case management. Exposes endpoints for case submission and status retrieval via HTTP POST and GET operations.",
+  "evidence": [
+    {
+      "excerpt": "openapi: 3.0.3\ninfo:\n  title: Permit Case API\n  version: \"1.0\"\npaths:\n  /cases:\n    post:\n      summary: Submit a permit case\n  /cases/{caseId}:\n    get:\n      summary: Read permit case status",
+      "locator": "code/openapi.yaml:1-19",
+      "source_type": "code"
+    }
+  ],
+  "id": "permit-case-api-interface",
+  "layer": "application",
+  "name": "Permit Case API",
+  "relationships": []
+}

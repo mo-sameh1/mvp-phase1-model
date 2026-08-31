@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Requirement",
+  "confidence": "observed",
+  "documentation": "Functional requirement that all permit case submissions must maintain a complete and auditable review trail to satisfy regulatory compliance obligations.",
+  "evidence": [
+    {
+      "excerpt": "The municipal permitting team has a regulatory compliance driver requiring every submitted permit case to keep an auditable review trail.",
+      "locator": "/evidence/motivation/digital-access-policy.md:6-7",
+      "source_type": "policy"
+    }
+  ],
+  "id": "auditable-review-trail-requirement",
+  "layer": "motivation",
+  "name": "Auditable Review Trail Requirement",
+  "relationships": []
+}
