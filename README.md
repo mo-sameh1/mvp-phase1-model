@@ -1,1 +1,0 @@
-# mvp-phase1-model
