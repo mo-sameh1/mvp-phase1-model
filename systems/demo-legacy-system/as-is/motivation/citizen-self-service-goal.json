@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Goal",
+  "confidence": "observed",
+  "documentation": "Strategic objective to enable citizens to submit permit requests and track case status independently through digital channels.",
+  "evidence": [
+    {
+      "excerpt": "Expected strategic concepts: Citizen self-service goal",
+      "locator": "/evidence/strategy/strategy-brief.md:10-14",
+      "source_type": "strategy"
+    }
+  ],
+  "id": "citizen-self-service-goal",
+  "layer": "motivation",
+  "name": "Citizen Self-Service Goal",
+  "relationships": []
+}

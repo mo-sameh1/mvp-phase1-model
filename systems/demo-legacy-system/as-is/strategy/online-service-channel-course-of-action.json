@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Course of Action",
+  "confidence": "observed",
+  "documentation": "Strategic approach to expose an online service channel for permit submission while maintaining operational continuity of the legacy review process during transition.",
+  "evidence": [
+    {
+      "excerpt": "The first course of action is to expose an online service channel for permit submission while keeping the legacy review process operational during the transition.",
+      "locator": "/evidence/strategy/strategy-brief.md:7-8",
+      "source_type": "strategy"
+    }
+  ],
+  "id": "online-service-channel-course-of-action",
+  "layer": "strategy",
+  "name": "Online Service Channel Course of Action",
+  "relationships": []
+}

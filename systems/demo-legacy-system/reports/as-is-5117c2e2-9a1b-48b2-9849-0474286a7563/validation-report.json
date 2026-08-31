@@ -1,0 +1,19 @@
+{
+  "counts_by_layer": {
+    "application": 7,
+    "business": 4,
+    "motivation": 4,
+    "strategy": 2,
+    "technology": 3
+  },
+  "report_paths": [
+    "/app/mvp-phase1-model/systems/demo-legacy-system/reports/as-is-5117c2e2-9a1b-48b2-9849-0474286a7563/validation-report.json",
+    "/app/mvp-phase1-model/systems/demo-legacy-system/reports/as-is-5117c2e2-9a1b-48b2-9849-0474286a7563/validation-report.md"
+  ],
+  "run_id": "as-is-5117c2e2-9a1b-48b2-9849-0474286a7563",
+  "status": "passed",
+  "system_id": "demo-legacy-system",
+  "total_elements": 20,
+  "total_relationships": 3,
+  "violations": []
+}
