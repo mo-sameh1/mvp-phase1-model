@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Application Component",
+  "confidence": "observed",
+  "documentation": "Publishes case-submitted audit events for downstream reporting. Generates audit trail records for case submissions.",
+  "evidence": [
+    {
+      "excerpt": "class AuditPublisher:\n    \"\"\"Publishes a case-submitted audit event for downstream reporting.\"\"\"\n\n    def publish_case_submitted(self, permit_case: PermitCase) -> dict[str, str]:",
+      "locator": "code/src/case_service.py:34-42",
+      "source_type": "code"
+    }
+  ],
+  "id": "audit-publisher",
+  "layer": "application",
+  "name": "Audit Publisher",
+  "relationships": []
+}

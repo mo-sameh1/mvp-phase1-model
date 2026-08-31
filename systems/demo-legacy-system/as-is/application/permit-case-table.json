@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Data Object",
+  "confidence": "observed",
+  "documentation": "Database table storing permit case records with case ID, applicant ID, status, and submission timestamp.",
+  "evidence": [
+    {
+      "excerpt": "create table permit_case (\n    case_id varchar(40) primary key,\n    applicant_id varchar(40) not null,\n    status varchar(30) not null,\n    submitted_at timestamp not null\n);",
+      "locator": "code/schema/case.sql:1-6",
+      "source_type": "code"
+    }
+  ],
+  "id": "permit-case-table",
+  "layer": "application",
+  "name": "Permit Case Table",
+  "relationships": []
+}
