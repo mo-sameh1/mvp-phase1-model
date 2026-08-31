@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Business Actor",
+  "confidence": "observed",
+  "documentation": "Business entity that submits permit requests and waits for updates on their applications.",
+  "evidence": [
+    {
+      "excerpt": "The Citizen Applicant submits the permit request and waits for updates.",
+      "locator": "/evidence/business/interview-transcript.md:8",
+      "source_type": "interview"
+    }
+  ],
+  "id": "citizen-applicant",
+  "layer": "business",
+  "name": "Citizen Applicant",
+  "relationships": []
+}

@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Data Object",
+  "confidence": "observed",
+  "documentation": "Database table storing audit events for permit cases. Records event type and creation timestamp with foreign key reference to permit_case.",
+  "evidence": [
+    {
+      "excerpt": "create table case_audit_event (\n    event_id varchar(40) primary key,\n    case_id varchar(40) not null references permit_case(case_id),\n    event_type varchar(60) not null,\n    created_at timestamp not null\n);",
+      "locator": "code/schema/case.sql:8-13",
+      "source_type": "code"
+    }
+  ],
+  "id": "case-audit-event-table",
+  "layer": "application",
+  "name": "Case Audit Event Table",
+  "relationships": []
+}

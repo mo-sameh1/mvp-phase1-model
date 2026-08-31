@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Driver",
+  "confidence": "observed",
+  "documentation": "Municipal permitting team must maintain an auditable review trail for every submitted permit case to meet regulatory compliance requirements.",
+  "evidence": [
+    {
+      "excerpt": "The municipal permitting team has a regulatory compliance driver requiring every submitted permit case to keep an auditable review trail.",
+      "locator": "/evidence/motivation/digital-access-policy.md:6-7",
+      "source_type": "policy"
+    }
+  ],
+  "id": "regulatory-compliance-driver",
+  "layer": "motivation",
+  "name": "Regulatory Compliance Driver",
+  "relationships": []
+}
