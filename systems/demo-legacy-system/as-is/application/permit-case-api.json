@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Application Interface",
+  "confidence": "observed",
+  "documentation": "API interface for submitting and reading permit cases.",
+  "evidence": [
+    {
+      "excerpt": "title: Permit Case API\n  version: \"1.0\"\npaths:\n  /cases:\n    post:\n      summary: Submit a permit case\n  /cases/{caseId}:\n    get:\n      summary: Read permit case status",
+      "locator": "/evidence/code/openapi.yaml:2-19",
+      "source_type": "code"
+    }
+  ],
+  "id": "permit-case-api",
+  "layer": "application",
+  "name": "Permit Case API",
+  "relationships": []
+}

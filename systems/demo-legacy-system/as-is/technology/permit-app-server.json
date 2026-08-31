@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Device",
+  "confidence": "observed",
+  "documentation": "AWS EC2 instance hosting the permit application server.",
+  "evidence": [
+    {
+      "excerpt": "resource \"aws_instance\" \"permit_app_server\" { ... Name = \"permit-app-server\"",
+      "locator": "/evidence/infra/main.tf:5-13",
+      "source_type": "iac"
+    }
+  ],
+  "id": "permit-app-server",
+  "layer": "technology",
+  "name": "Permit App Server",
+  "relationships": []
+}
