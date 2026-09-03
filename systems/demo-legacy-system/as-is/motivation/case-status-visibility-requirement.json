@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Requirement",
+  "confidence": "observed",
+  "documentation": "Need for applicants to view permit case status online without requiring contact with the service desk.",
+  "evidence": [
+    {
+      "excerpt": "applicants should be able to submit a permit request online and later see the case status without calling the service desk.",
+      "locator": "/evidence/motivation/digital-access-policy.md:8-9",
+      "source_type": "policy"
+    }
+  ],
+  "id": "case-status-visibility-requirement",
+  "layer": "motivation",
+  "name": "Case Status Visibility Requirement",
+  "relationships": []
+}
