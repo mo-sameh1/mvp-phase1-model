@@ -1,0 +1,27 @@
+{
+  "ambiguous_conflicts": [],
+  "counts_after_by_layer": {
+    "application": 7,
+    "business": 4,
+    "motivation": 6,
+    "strategy": 2,
+    "technology": 3
+  },
+  "counts_before_by_layer": {
+    "application": 7,
+    "business": 4,
+    "motivation": 6,
+    "strategy": 2,
+    "technology": 3
+  },
+  "merge_decisions": [],
+  "report_paths": [
+    "/app/mvp-phase1-model/systems/demo-legacy-system/reports/as-is-e8a2272e-62f7-43c8-a8ae-aff5e8c602c5/reconciliation-report.json",
+    "/app/mvp-phase1-model/systems/demo-legacy-system/reports/as-is-e8a2272e-62f7-43c8-a8ae-aff5e8c602c5/reconciliation-report.md"
+  ],
+  "run_id": "as-is-e8a2272e-62f7-43c8-a8ae-aff5e8c602c5",
+  "status": "completed",
+  "system_id": "demo-legacy-system",
+  "total_elements_after": 22,
+  "total_elements_before": 22
+}

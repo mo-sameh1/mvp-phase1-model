@@ -1,0 +1,16 @@
+{
+  "archimate_type": "Requirement",
+  "confidence": "observed",
+  "documentation": "Need for applicants to submit permit requests through an online channel without requiring direct contact with the service desk.",
+  "evidence": [
+    {
+      "excerpt": "applicants should be able to submit a permit request online and later see the case status without calling the service desk.",
+      "locator": "/evidence/motivation/digital-access-policy.md:8-9",
+      "source_type": "policy"
+    }
+  ],
+  "id": "online-permit-submission-requirement",
+  "layer": "motivation",
+  "name": "Online Permit Submission Requirement",
+  "relationships": []
+}

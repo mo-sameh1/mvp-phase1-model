@@ -1,0 +1,28 @@
+{
+  "archimate_type": "Application Service",
+  "confidence": "observed",
+  "documentation": "Application service that accepts permit cases and returns status to callers. Provides the primary interface for case submission.",
+  "evidence": [
+    {
+      "excerpt": "class CaseHandlingService:\n    \"\"\"Application service that accepts permit cases and returns status to callers.\"\"\"\n\n    def __init__(self, system: CaseManagementSystem) -> None:",
+      "locator": "code/src/case_service.py:24-31",
+      "source_type": "code"
+    }
+  ],
+  "id": "case-handling-service",
+  "layer": "application",
+  "name": "Case Handling Service",
+  "relationships": [
+    {
+      "evidence": [
+        {
+          "excerpt": "Case Handling Service serves Permit Review Process.",
+          "locator": "integration/api-integrations.md:9",
+          "source_type": "integration"
+        }
+      ],
+      "target_id": "permit-review-process",
+      "type": "Serving"
+    }
+  ]
+}
